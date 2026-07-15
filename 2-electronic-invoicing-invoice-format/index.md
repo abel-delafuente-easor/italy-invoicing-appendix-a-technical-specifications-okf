@@ -1,0 +1,29 @@
+# 2 ELECTRONIC INVOICING – INVOICE FORMAT
+
+- [Overview](./overview.md) - Starts on source page 30
+- [2.1 PART ONE](./2-1-part-one.md) - Starts on source page 31
+- [2.1.1 ELECTRONIC INVOICE HEADER: Transmission Data](./2-1-1-electronic-invoice-header-transmission-data.md) - Starts on source page 31
+- [2.1.2 ELECTRONIC INVOICE HEADER – Seller’s/provider details](./2-1-2-electronic-invoice-header-sellers-provider-details.md) - Starts on source page 32
+- [2.1.3 ELECTRONIC INVOICE HEADER – Details of the seller/provider’s tax representative](./2-1-3-electronic-invoice-header-details-of-the-seller-providers-tax-representative.md) - Starts on source page 35
+- [2.1.4 ELECTRONIC INVOICE HEADER – Buyer/orderer details](./2-1-4-electronic-invoice-header-buyer-orderer-details.md) - Starts on source page 36
+- [2.1.5 ELECTRONIC INVOICE HEADER – Third-party intermediary issuer details](./2-1-5-electronic-invoice-header-third-party-intermediary-issuer-details.md) - Starts on source page 39
+- [2.1.6 ELECTRONIC INVOICE HEADER: Issuing subject](./2-1-6-electronic-invoice-header-issuing-subject.md) - Starts on source page 40
+- [2.1.7 ELECTRONIC INVOICE BODY: General data](./2-1-7-electronic-invoice-body-general-data.md) - Starts on source page 40
+- [2.1.8 ELECTRONIC INVOICE BODY: Goods/services data](./2-1-8-electronic-invoice-body-goods-services-data.md) - Starts on source page 46
+- [2.1.9 ELECTRONIC INVOICE BODY – Vehicle data](./2-1-9-electronic-invoice-body-vehicle-data.md) - Starts on source page 52
+- [2.1.10 ELECTRONIC INVOICE BODY – Payment data](./2-1-10-electronic-invoice-body-payment-data.md) - Starts on source page 52
+- [2.1.11 ELECTRONIC INVOICE BODY – Attachments](./2-1-11-electronic-invoice-body-attachments.md) - Starts on source page 54
+- [2.2 PART TWO](./2-2-part-two.md) - Starts on source page 54
+- [2.2.1 XML file schema](./2-2-1-xml-file-schema.md) - Starts on source page 54
+- [2.2.2 Root element “fattura elettronica”](./2-2-2-root-element-fattura-elettronica.md) - Starts on source page 54
+- [2.2.3 Electronic invoice Header: Transmission data](./2-2-3-electronic-invoice-header-transmission-data.md) - Starts on source page 57
+- [2.2.4 Electronic invoice header: Seller/provider](./2-2-4-electronic-invoice-header-seller-provider.md) - Starts on source page 58
+- [2.2.5 Electronic invoice header: Seller/provider’s tax representative](./2-2-5-electronic-invoice-header-seller-providers-tax-representative.md) - Starts on source page 65
+- [2.2.6 Electronic invoice header: Buyer/orderer](./2-2-6-electronic-invoice-header-buyer-orderer.md) - Starts on source page 66
+- [2.2.7 Electronic invoice header: Third-party intermediary issuer](./2-2-7-electronic-invoice-header-third-party-intermediary-issuer.md) - Starts on source page 70
+- [2.2.8 Electronic invoice header: Issuing subject](./2-2-8-electronic-invoice-header-issuing-subject.md) - Starts on source page 70
+- [2.2.9 Electronic invoice body: General data](./2-2-9-electronic-invoice-body-general-data.md) - Starts on source page 71
+- [2.2.10 Electronic invoice body: Goods/services data](./2-2-10-electronic-invoice-body-goods-services-data.md) - Starts on source page 83
+- [2.2.11 Electronic invoice body: Vehicle data](./2-2-11-electronic-invoice-body-vehicle-data.md) - Starts on source page 89
+- [2.2.12 Electronic invoice body: Payment data](./2-2-12-electronic-invoice-body-payment-data.md) - Starts on source page 90
+- [2.2.13 Electronic invoice body: Attachments](./2-2-13-electronic-invoice-body-attachments.md) - Starts on source page 93

@@ -1,0 +1,21 @@
+# 1 ELECTRONIC INVOICING – PROCESS RULES
+
+- [Overview](./overview.md) - Starts on source page 10
+- [1.1 DEFINITIONS](./1-1-definitions.md) - Starts on source page 10
+- [1.2 PROCEDURE FOR ISSUING ELECTRONIC INVOICES](./1-2-procedure-for-issuing-electronic-invoices.md) - Starts on source page 11
+- [1.2.1 Electronic signature formats and time reference](./1-2-1-electronic-signature-formats-and-time-reference.md) - Starts on source page 11
+- [1.2.2 Name of the files to be transmitted](./1-2-2-name-of-the-files-to-be-transmitted.md) - Starts on source page 12
+- [1.3 PROCESS FOR TRANSMITTING INVOICES AND RECEIPTS](./1-3-process-for-transmitting-invoices-and-receipts.md) - Starts on source page 14
+- [1.3.1 Transmission of the file to the ES](./1-3-1-transmission-of-the-file-to-the-es.md) - Starts on source page 14
+- [1.3.2 Transmission of the file to the receiving entity](./1-3-2-transmission-of-the-file-to-the-receiving-entity.md) - Starts on source page 18
+- [1.4 PROCEDURES FOR THE FORWARDING OF COMMUNICATIONS BY THE ES](./1-4-procedures-for-the-forwarding-of-communications-by-the-es.md) - Starts on source page 21
+- [1.5 MODES OF INTERACTION WITH THE EXCHANGE SYSTEM](./1-5-modes-of-interaction-with-the-exchange-system.md) - Starts on source page 22
+- [1.5.1 Interaction between the receiving subject and the ES](./1-5-1-interaction-between-the-receiving-subject-and-the-es.md) - Starts on source page 22
+- [1.5.2 Procedure for identifying the transmitting entity for the purposes of interaction with the ES](./1-5-2-procedure-for-identifying-the-transmitting-entity-for-the-purposes-of-interaction-with-the.md) - Starts on source page 23
+- [1.5.3 Procedure for registering the web service and SFTP channels](./1-5-3-procedure-for-registering-the-web-service-and-sftp-channels.md) - Starts on source page 23
+- [1.5.4 Procedure for sending invoice to ES](./1-5-4-procedure-for-sending-invoice-to-es.md) - Starts on source page 24
+- [1.5.5 Procedure for forwarding the invoice to the receiving entity](./1-5-5-procedure-for-forwarding-the-invoice-to-the-receiving-entity.md) - Starts on source page 24
+- [1.5.6 Simplified flow](./1-5-6-simplified-flow.md) - Starts on source page 25
+- [1.5.7 Procedure for managing receipts](./1-5-7-procedure-for-managing-receipts.md) - Starts on source page 26
+- [1.6 CHECKS CARRIED OUT BY THE ES](./1-6-checks-carried-out-by-the-es.md) - Starts on source page 27
+- [1.7 ES PROCESSING TIMES](./1-7-es-processing-times.md) - Starts on source page 28

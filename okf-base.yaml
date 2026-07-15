@@ -1,0 +1,28 @@
+okf_version: '0.1'
+base:
+  name: Appendix A Technical Specifications
+  roots:
+  - path: .
+  reserved_files:
+    index: index.md
+    log: log.md
+  link_resolution:
+    scope: base
+    external_refs: []
+profile:
+  types:
+    Technical Specification Section:
+      required:
+      - type
+      - title
+      - description
+      optional:
+      - resource
+      - tags
+      - timestamp
+      - source_pages
+hygiene:
+  broken_links: warn
+  split_candidates: 'off'
+  reserved_files: warn
+  unknown_fields: 'off'
